@@ -1,0 +1,23 @@
+# Python okruženje
+.venv/
+__pycache__/
+*.pyc
+
+# Skup podataka (preuzima se automatski pri pokretanju)
+data/
+
+# Seminarski rad i prateći dokumenti (predaju se zasebno, nisu dio koda)
+Seminarski_rad.md
+Seminarski_rad.html
+Seminarski_rad.pdf
+Objasnjenje_projekta.md
+Kako_sam_radio.md
+Prezentacija.html
+Prezentacija_vodic.md
+make_paper_html.py
+slike/
+Primjer izgleda seminarskog rada.pdf
+
+# OS / alati
+.DS_Store
+.impeccable/
